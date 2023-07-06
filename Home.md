@@ -14,7 +14,7 @@ openai:
   app-key: '用户key'
   app-secret: '用户密钥'
 ```
-### 其它
+### 非SpringBoot项目
 1. 引入maven依赖
 ```xml
 <dependency>
